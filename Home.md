@@ -2,9 +2,9 @@ Welcome to the KWP2000_arduino wiki!
 
 # KWP2000_arduino
 
-funzioni:
+function:
  
-<h3>float kwp2000_request(int mode, int pid);</h3>
+<h3>float kwp::request(int mode, int pid);</h3>
 
 -  Request the parameters of the car.
   It needs the mode and the PID.
